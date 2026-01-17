@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    border: 5px solid purple;
+    width: 300px;
+}
+
+.srch-box{
+    border: 5px solid yellow;
+    margin: 2px;
+    padding: 3px;
+}
+
+.claculator-Elements{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    border: 3px solid red;
+    gap: 4px;
+}
+
+.elements{
+    border: 3px solid green;
+    padding: 20px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+#equalsto{
+    /* grid-area: 2/4/6/5; */
+    grid-row: 3 /span 4;
+    grid-column: 4;
+    border: 3px solid rgb(2, 0, 128);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* #zero{
+    grid-row: 5;
+    grid-column: 2;
+} */
+
+#src-box{
+    grid-row: 1;
+    grid-column: 1/ span 4;
+}
